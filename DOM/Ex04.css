@@ -1,0 +1,76 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    position: center;
+    text-align: center;
+    margin: 0;
+    padding: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     color: #000000;
+    text-align: center;
+}
+
+.container {
+    background-color: rgba(248, 248, 248, 0.9); /* fundo semi-transparente */
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    background-color: #008cff;
+    color: rgb(255, 255, 255);
+    padding: 20px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    width: 180px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    padding: 5px 8px;
+    width: 180px;
+    border: 1px solid #000fe7;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input[type="button"] {
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="button"]:hover {
+    background-color: #005fa3;
+}
+
+#resultado, #imc, #login {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}

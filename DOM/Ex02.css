@@ -1,0 +1,86 @@
+body {
+    position: center;
+    margin: 0;
+    padding: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     color: #050303;
+    text-align: center;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('imagens/imagem2.png');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.6; /* aqui você controla a opacidade */
+    z-index: -1;   /* envia para trás do conteúdo */
+}
+
+
+
+.container {
+    background-color: rgba(255, 255, 255, 0.9); /* fundo semi-transparente */
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(231, 9, 231);
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    width: 180px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="password"] {
+    padding: 5px 8px;
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+input[type="button"] {
+    background-color: #e26be2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="button"]:hover {
+    background-color: #611770;
+}
+
+#resultado, #imc, #login {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
